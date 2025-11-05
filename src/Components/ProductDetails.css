@@ -1,0 +1,107 @@
+.details-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #ff8c00;
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif;
+  padding: 40px;
+}
+
+.details-card {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  padding: 40px;
+  max-width: 450px;
+  width: 100%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.details-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.details-image {
+  width: 220px;
+  height: 220px;
+  border-radius: 12px;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+
+.details-info {
+  text-align: left;
+  margin-top: 10px;
+}
+
+.details-info p {
+  margin: 10px 0;
+  font-size: 16px;
+  color: #333;
+}
+
+.details-info b {
+  color: #111;
+}
+
+.star {
+  color: gold;
+  font-size: 18px;
+}
+
+.back-btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 20px;
+  background-color: #ff8c00;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+.rating-stars .star.filled {
+  color: gold;    /* filled stars are gold */
+}
+
+.rating-stars .star.empty {
+  color: #ccc;    /* empty stars are gray */
+}
+
+.rating-stars .star {
+  font-size: 20px;
+  margin-right: 2px;
+}
+
+.rating {
+  color: #FFD700 ; /* Gold */
+  font-size: 18px;
+  text-shadow: 0 0 3px rgba(0, 0, 0, 0.3);
+}
+.product-details {
+  text-align: center;
+  padding: 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+.product-rating {
+  font-size: 24px;
+  margin: 10px 0;
+}
+
+.star {
+  color: lightgray;
+  margin: 0 2px;
+}
+
+.star.filled {
+  color: gold;
+}
+
+.back-btn:hover {
+  background-color: #e67600;
+  transform: scale(1.05);
+}
